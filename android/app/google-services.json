@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "571282144466",
+    "project_id": "todocreate",
+    "storage_bucket": "todocreate.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:571282144466:android:e238a189ca79320127410b",
+        "android_client_info": {
+          "package_name": "com.mycompany.todocreate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBarO06Tk7utqHMg1oHSqWdfJ9md96JeEo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
